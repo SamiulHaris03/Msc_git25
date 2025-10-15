@@ -1,2 +1,4 @@
 Mars is the red planet 
-It is a planet in the solar system 
+it is a planet in the solar system 
+Mars is the fourth planet from the sun
+Mars is often referred to as the "Red planet" 
